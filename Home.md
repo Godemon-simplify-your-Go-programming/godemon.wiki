@@ -7,11 +7,11 @@
 ##### Godemon are CLI tools that allows user to using hot reload and project managment. Godemon is using config file called - `project.json`. In next pages I will explain how to use `godemon`. Now we need to learn how to install Godemon.
 ---
 
-### Installation using `installer.sh`
+### Installation using `godemon-installer.sh`
 
 1. Download the `installer.sh` from the newest release
-2. Use command in terminal - `sudo chmod 777 ./installer.sh`
-3. After this use command - `sudo ./installer.sh`
+2. Use command in terminal - `sudo chmod 777 ./godemon-installer.sh`
+3. After this use command - `sudo ./godemon-installer.sh and choose 1st option`
 
 
 ---
@@ -26,6 +26,6 @@
 ---
 ### Updating the `godemon`
 
-1. Download the `update.sh` from the newest release
-2. Use command in terminal - `sudo chmod 777 ./update.sh`
-3. After this use command - `sudo ./update.sh`
+1. Download the `godemon-installer.sh` from the newest release
+2. Use command in terminal - `sudo chmod 777 ./godemon-installer.sh`
+3. After this use command - `sudo ./godemon-installer.sh` and choose 2nd option
