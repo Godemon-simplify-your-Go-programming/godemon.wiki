@@ -11,17 +11,18 @@
 
 1. Download the `installer.sh` from the newest release
 2. Use command in terminal - `sudo chmod 777 ./godemon-installer.sh`
-3. After this use command - `sudo ./godemon-installer.sh and choose 1st option`
+3. After this use command - `sudo ./godemon-installer.sh` and choose 1st option
 
 
 ---
 ### Installation from source code
 
-1. Use command - `wget https://github.com/nProgrammer/godemon/archive/X.X.X.zip`
+1. Use command - `wget https://github.com/nProgrammer/godemon/archive/XX.XX.zip`
 2. Unzip the .zip directory
 3. Go to directory with source code
 4. Use command - `go build`
-5. After this use command - `sudo chmod 777 ./godemon && sudo mv ./godemon /bin/godemon`
+5. After this use command - `sudo chmod 777 ./godemon; mkdir ~/.godemon; mkdir ~/.godemon/bin; mv ./godemon ~/.godemon/bin`
+6. Now add `export PATH=$PATH:~/.godemon/bin` to file `.bashrc`
 
 ---
 ### Updating the `godemon`
